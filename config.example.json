@@ -1,0 +1,17 @@
+{
+  "telegram": {
+    "bot_token": "",
+    "group_id": "",
+    "owner_id": ""
+  },
+  "database": {
+    "host": "",
+    "port": 3050,
+    "path": "",
+    "user": "SYSDBA",
+    "password": ""
+  },
+  "firebird": {
+    "lib_path": "/usr/lib/x86_64-linux-gnu/firebird/3.0/lib"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "TELEGRAM_ID_1": {
+    "isim": "Kullanici 1",
+    "grup_kodu": "110 CARI_KODU",
+    "aciklama": "Yetkili kullanici"
+  },
+  "TELEGRAM_ID_2": {
+    "isim": "Kullanici 2",
+    "grup_kodu": null,
+    "aciklama": "Tum carileri gorebilir"
+  }
+}
